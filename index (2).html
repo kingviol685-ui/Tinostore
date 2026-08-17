@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tino Store — Print, branding & design. Shop products and chat with Tino AI Assistant." />
+  <title>Tino Store | Print · Brand · Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect rx='22' width='100' height='100' fill='%230d9488'/><text x='50' y='68' text-anchor='middle' font-size='52' font-family='system-ui' font-weight='700' fill='white'>T</text></svg>" />
+</head>
+<body>
+  <!-- AI Disclaimer Banner -->
+  <div class="ai-banner" id="aiBanner" role="status">
+    <span>💬 When you chat, you’re talking with <strong>Tino AI</strong> — not a human. Need a person? <a href="mailto:support@tino.store">Email support</a> or WhatsApp us anytime.</span>
+    <button type="button" class="banner-close" id="bannerClose" aria-label="Dismiss banner">×</button>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container">
+      <a href="#home" class="logo" aria-label="Tino Store home">
+        <span class="logo-mark">T</span>
+        <span class="logo-text">Tino<span class="logo-accent">Store</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost" id="openAuthBtn">Sign in</button>
+        <button type="button" class="btn btn-primary" id="openChatBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+          Chat with Tino AI
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Print · Branding · Design</p>
+          <h1>Your brand, <span class="gradient-text">perfectly printed</span> — with AI that actually helps.</h1>
+          <p class="hero-lead">
+            Shop custom print products, get instant quotes, track orders, and ask Tino AI anything about products, pricing, and design — 24/7.
+          </p>
+          <div class="hero-cta">
+            <a href="#products" class="btn btn-primary btn-lg">Browse products</a>
+            <button type="button" class="btn btn-outline btn-lg" id="heroChatBtn">Try Tino AI free</button>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>24/7</strong><span>AI support</span></li>
+            <li><strong>Fast</strong><span>3–5 day delivery</span></li>
+            <li><strong>Secure</strong><span>Guest or account</span></li>
+          </ul>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="mini-chat">
+            <div class="mini-chat-header">
+              <span class="status-dot"></span>
+              Tino AI · Online
+            </div>
+            <div class="mini-msg bot">Hi! I’m Tino AI. Looking for business cards, flyers, or a custom quote?</div>
+            <div class="mini-msg user">I need 500 premium business cards</div>
+            <div class="mini-msg bot">Great choice. Matte or gloss? I can recommend stock and generate a quote in seconds.</div>
+            <div class="mini-typing"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Catalog</p>
+          <h2>Popular products</h2>
+          <p class="section-sub">Print-ready essentials for brands, events, and everyday business.</p>
+        </div>
+        <div class="product-grid" id="productGrid">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What we do</p>
+          <h2>Services built for growing brands</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon">🖨️</div>
+            <h3>Custom printing</h3>
+            <p>Business cards, flyers, posters, packaging, stickers, and more — quality finishes and clear turnaround times.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🎨</div>
+            <h3>Branding & design</h3>
+            <p>Logos, mockups, and marketing graphics. Ask Tino AI for design ideas or generate store-scoped AI images.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">📦</div>
+            <h3>Orders & quotes</h3>
+            <p>Place and track orders, request refunds when eligible, and get AI-assisted quotations in chat.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🤖</div>
+            <h3>Tino AI Assistant</h3>
+            <p>Natural conversation for FAQs, product search, recommendations, captions, and email drafts — with safety guardrails.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Simple flow</p>
+          <h2>From question to checkout</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Open the site</h3>
+            <p>Browse as a guest or sign in for saved chats, orders, and badges.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>Chat with Tino AI</h3>
+            <p>Ask about products, pricing, printing options, or request a quotation.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Get smart answers</h3>
+            <p>AI uses the knowledge base and catalog context, then verifies responses for safety.</p>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <h3>Order with confidence</h3>
+            <p>Checkout securely. Track status, shipping, and support in one place.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container narrow">
+        <div class="section-head">
+          <p class="eyebrow">Help</p>
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list" id="faqList">
+          <details class="faq-item" open>
+            <summary>Is Tino AI a real person?</summary>
+            <p>No. Tino AI is an automated assistant. A clear disclaimer appears in chat. You can always escalate to a human via email or WhatsApp.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I use the store without creating an account?</summary>
+            <p>Yes. Guests can browse products and chat with limited history (retained ~30 days). Purchases and saved chats require registration and email verification.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What can Tino AI help me with?</summary>
+            <p>Product questions, recommendations, FAQs, quotations, order tracking help, design ideas, captions, and store-related AI image concepts (logos, flyers, mockups). NSFW, impersonation, and illegal requests are blocked.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How long does delivery take?</summary>
+            <p>Most standard print products ship in about 3–5 business days. Exact timing depends on product, quantity, and location — ask Tino AI for an estimate.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I contact human support?</summary>
+            <p>Email <a href="mailto:support@tino.store">support@tino.store</a> or use the human handoff link inside the chat panel anytime.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <h2>Ready when you are</h2>
+          <p>Start as a guest or create a free account. Tino AI is one click away.</p>
+        </div>
+        <div class="cta-actions">
+          <button type="button" class="btn btn-primary btn-lg" id="ctaChatBtn">Open Tino AI</button>
+          <button type="button" class="btn btn-outline-light btn-lg" id="ctaAuthBtn">Create account</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo">
+          <span class="logo-mark">T</span>
+          <span class="logo-text">Tino<span class="logo-accent">Store</span></span>
+        </a>
+        <p class="footer-tag">Print, branding, and an AI assistant that knows your catalog.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="mailto:support@tino.store">support@tino.store</a></li>
+          <li><a href="#" id="footerChatLink">Chat with Tino AI</a></li>
+          <li><a href="#faq">Human escalation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy policy</a></li>
+          <li><a href="#">Terms of service</a></li>
+          <li><a href="#">NDPR / GDPR notice</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Tino Store. All rights reserved.</p>
+      <p class="footer-note">Starter frontend · Wire your backend &amp; LLM API to go live</p>
+    </div>
+  </footer>
+
+  <!-- Auth Modal -->
+  <div class="modal-overlay" id="authModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button type="button" class="modal-close" id="authClose" aria-label="Close">×</button>
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" data-tab="login">Sign in</button>
+        <button type="button" class="auth-tab" data-tab="register">Register</button>
+      </div>
+
+      <form id="loginForm" class="auth-form" autocomplete="on">
+        <h2 id="authTitle">Welcome back</h2>
+        <p class="auth-sub">Sign in with email or username.</p>
+        <label>
+          Email or username
+          <input type="text" name="login_id" required placeholder="you@email.com" minlength="3" />
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" required minlength="8" placeholder="••••••••" />
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Sign in</button>
+        <p class="auth-hint">Demo only — connect to your API. Guests can chat without signing in.</p>
+      </form>
+
+      <form id="registerForm" class="auth-form" hidden autocomplete="on">
+        <h2>Create your account</h2>
+        <p class="auth-sub">Full access to orders, saved chats, and badges.</p>
+        <label>
+          Full name
+          <input type="text" name="full_name" required minlength="2" maxlength="100" placeholder="Ada Okonkwo" />
+        </label>
+        <label>
+          Username
+          <input type="text" name="username" required minlength="3" maxlength="30" pattern="[A-Za-z0-9_]+" placeholder="ada_ok" />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required placeholder="you@email.com" />
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" required minlength="8" placeholder="Min 8 chars, 1 upper, 1 number, 1 special" />
+        </label>
+        <label>
+          Confirm password
+          <input type="password" name="confirm_password" required minlength="8" />
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Create account</button>
+        <p class="auth-hint">Password rules match the Tino spec. Email verification is required before purchase.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Chat Panel -->
+  <div class="chat-overlay" id="chatOverlay" hidden></div>
+  <aside class="chat-panel" id="chatPanel" aria-hidden="true" aria-label="Tino AI chat">
+    <header class="chat-header">
+      <div class="chat-identity">
+        <div class="chat-avatar" aria-hidden="true">T</div>
+        <div>
+          <strong>Tino AI Assistant</strong>
+          <span class="chat-status"><span class="status-dot"></span> Online · Store assistant</span>
+        </div>
+      </div>
+      <div class="chat-header-actions">
+        <button type="button" class="icon-btn" id="clearChatBtn" title="New conversation" aria-label="New conversation">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <button type="button" class="icon-btn" id="closeChatBtn" aria-label="Close chat">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="chat-disclaimer">
+      You’re chatting with an AI, not a human.
+      <a href="mailto:support@tino.store">Contact a person</a>
+    </div>
+
+    <div class="chat-messages" id="chatMessages" role="log" aria-live="polite"></div>
+
+    <div class="chat-suggestions" id="chatSuggestions">
+      <button type="button" data-prompt="What products do you offer?">Products</button>
+      <button type="button" data-prompt="I need a quote for 500 business cards">Get a quote</button>
+      <button type="button" data-prompt="How long is delivery?">Delivery time</button>
+      <button type="button" data-prompt="Help me choose a flyer size">Flyer sizes</button>
+    </div>
+
+    <form class="chat-input-bar" id="chatForm">
+      <input
+        type="text"
+        id="chatInput"
+        placeholder="Ask about products, orders, design…"
+        maxlength="2000"
+        autocomplete="off"
+        aria-label="Message Tino AI"
+      />
+      <button type="submit" class="btn btn-primary send-btn" aria-label="Send message">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      </button>
+    </form>
+  </aside>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <button type="button" class="fab-chat" id="fabChat" aria-label="Open Tino AI chat">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+  </button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
